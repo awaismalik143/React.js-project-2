@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+.navbar01{
+    position:absolute ;
+position: fixed;
+z-index: 7;
+top: 70px;
+
+}
+
+
+
+
+
+
+@keyframes slide {
+    0% {
+      transform: translateX(0);
+    }
+    99% {
+      transform: translateX(-50%);
+    }
+    100% {
+      transform: translateX(0); 
+    }
+}
+
+.animate-slide {
+    display: flex;
+    animation: slide 50s linear infinite;
+    animation-timing-function: linear;
+    animation-duration: 50s;
+   
+
+}
+
+  
